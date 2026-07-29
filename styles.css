@@ -589,7 +589,7 @@ p {
 /* —— Services —— */
 .services {
   display: grid;
-  grid-template-columns: repeat(2, 1fr);
+  grid-template-columns: repeat(3, 1fr);
   gap: 1px;
   background: var(--line);
   border: 1px solid var(--line);
@@ -624,6 +624,37 @@ p {
 }
 
 .service p {
+  color: var(--ink-soft);
+  font-size: 0.98rem;
+}
+
+/* —— Search intents —— */
+.section--intents {
+  padding-top: 0;
+}
+
+.intents {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1rem;
+}
+
+.intent {
+  padding: 1.5rem 1.4rem;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--bg-elevated);
+}
+
+.intent h3 {
+  font-family: var(--font-display);
+  font-size: 1.15rem;
+  letter-spacing: -0.02em;
+  margin-bottom: 0.55rem;
+  color: var(--cyan-bright);
+}
+
+.intent p {
   color: var(--ink-soft);
   font-size: 0.98rem;
 }
@@ -1003,6 +1034,10 @@ p {
     grid-template-columns: 1fr;
   }
 
+  .services {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
   .product--featured {
     grid-row: auto;
   }
@@ -1100,6 +1135,10 @@ p {
   }
 
   .services {
+    grid-template-columns: 1fr;
+  }
+
+  .intents {
     grid-template-columns: 1fr;
   }
 
