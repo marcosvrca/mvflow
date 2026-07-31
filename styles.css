@@ -689,7 +689,7 @@ p {
 }
 
 .product--featured {
-  grid-row: span 2;
+  grid-row: span 3;
   background:
     linear-gradient(165deg, rgba(0, 174, 239, 0.12), transparent 45%),
     rgba(11, 18, 32, 0.92);
