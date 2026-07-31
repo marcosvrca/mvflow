@@ -668,7 +668,7 @@ p {
 
 .products {
   display: grid;
-  grid-template-columns: 1.15fr 1fr;
+  grid-template-columns: repeat(2, 1fr);
   gap: 1.25rem;
 }
 
@@ -689,7 +689,6 @@ p {
 }
 
 .product--featured {
-  grid-row: span 3;
   background:
     linear-gradient(165deg, rgba(0, 174, 239, 0.12), transparent 45%),
     rgba(11, 18, 32, 0.92);
@@ -1037,10 +1036,6 @@ p {
 
   .services {
     grid-template-columns: repeat(2, 1fr);
-  }
-
-  .product--featured {
-    grid-row: auto;
   }
 
   .steps {
