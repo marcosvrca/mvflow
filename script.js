@@ -5,6 +5,11 @@
 const WHATSAPP_NUMBER = "5563991120229";
 const DEFAULT_WA_MSG =
   "Olá, Marcos! Vim pela landing da mvFlow e quero conversar sobre um projeto.";
+const PRESENTATION_LINKS = {
+  mvgrafix: "https://marcosvrca.github.io/apresentacao_mvgrafix/",
+  landings: "https://marcosvrca.github.io/apresentacao_landings/",
+  bots: "https://marcosvrca.github.io/apresentacao_bots/",
+};
 
 function waLink(message = DEFAULT_WA_MSG) {
   const text = encodeURIComponent(message);
@@ -14,6 +19,16 @@ function waLink(message = DEFAULT_WA_MSG) {
     )}&body=${text}`;
   }
   return `https://wa.me/${WHATSAPP_NUMBER}?text=${text}`;
+}
+
+function bindPresentationLinks() {
+  document.querySelectorAll("[data-presentation]").forEach((el) => {
+    const url = PRESENTATION_LINKS[el.getAttribute("data-presentation")];
+    if (!url) return;
+    el.setAttribute("href", url);
+    el.setAttribute("target", "_blank");
+    el.setAttribute("rel", "noopener noreferrer");
+  });
 }
 
 function bindWhatsAppLinks() {
@@ -102,6 +117,7 @@ function initYear() {
 }
 
 document.addEventListener("DOMContentLoaded", () => {
+  bindPresentationLinks();
   bindWhatsAppLinks();
   initNav();
   initScrollProgress();
